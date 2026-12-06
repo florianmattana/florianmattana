@@ -1,7 +1,11 @@
 # Florian Mattana
-**GPU Performance Engineer**
+**AI Security Researcher**
 
-CUDA kernel with a focus on the full compilation pipeline — CUDA to PTX to SASS — and low-level GPU design.
+I come from GPU performance systems, with five years of production work behind me. I now work in cybersecurity, focused on the GPU and the AI servers built around it: I reverse-engineer and decompile GPU code (SASS, cubin, fatbin) and analyze GPU drivers and firmware to make what the device actually executes inspectable.
+
+As a research Engineer at Eclypsium, I build GPU binary analysis into static-analysis tooling and research the integrity of GPU-accelerated AI servers, from firmware to the code running on the accelerator.
+
+What I bring is depth in the GPU itself: years below the CUDA abstraction, in PTX and SASS, reading GPU binaries at the bit level. The same skill security needs to tell what a GPU is really doing, pointed at defense instead of performance..
 
 [Blog](https://florianmattana.com) · [LinkedIn](https://www.linkedin.com/in/florian-elio-mattana/) · [X](https://x.com/florian_mattana)
 
@@ -76,9 +80,3 @@ Profiling and diagnosing real-world GPU kernels from other engineers. Example : 
 * [**Building an FP4 Fused Attention Kernel on Consumer Blackwell (SM120)**](https://florianmattana.com/posts/fp4-fused-attention-kernel-sm120/) · March 2026 · 39 min
 * [**From Silicon to Thread Identity: How CUDA Threads Know Who They Are**](https://florianmattana.com/posts/from-silicon-to-thread-identity/) · February 2026 · 8 min
 * [**Exploring PTX: A Close Look at Tile Optimization in CUDA**](https://florianmattana.com/posts/exploring-ptx-tile-optimization/) · January 2026 · 10 min
-
----
-
-## Background
-
-Previously: GPU software engineer at Melexis (A10G) on calibration pipelines across FP64 → FP8. Before that, Airbus (V100) on CUDA defect detection, and DPD Group (T4) migrating a parcel matching pipeline from CPU to GPU.
